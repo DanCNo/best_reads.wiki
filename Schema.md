@@ -1,8 +1,51 @@
-Schema
+# Schema
 
 
-
+### Users
 Column Name | Data Type | Details
 --- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+id | integer | not null, primary key
+username | string | not null, indexed, unique
+email | string | not null, unique
+password_digest | string | not null
+session_token | string | not null, indexed, unique
+created_at | datetime | not null
+updated_at | datetime | not null
+index on username
+
+### Books
+Column Name | Data Type | Details
+--- | --- | ---
+id | integer | not null, primary key
+title | string | not null
+description | string | not null
+author | string | not null
+pages | integer | not null
+published_date | date | not null
+bookshelf_id | integer | allow_nil, indexed, unique
+created_at | datetime | not null
+updated_at | datetime | not null
+index on title, bookshelf_id
+
+### Bookshelves
+Column Name | Data Type | Details
+--- | --- | ---
+id | integer | not null, primary key
+title | string | not null
+user_id | integer | not null, indexed, unique
+created_at | datetime | not null
+updated_at | datetime | not null
+index on title, user_id
+
+### Reviews
+Column Name | Data Type | Details
+--- | --- | ---
+id | integer | not null, primary key
+title | string | not null
+body | text | allow_nil
+rating | integer | not null
+author_id | integer | not null, indexed, unique
+book_id | integer | not null, indexed, unique
+created_at | datetime | not null
+updated_at | datetime | not null
+index on author_id, book_id
