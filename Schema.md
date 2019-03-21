@@ -62,33 +62,3 @@ updated_at | datetime | not null
 index on author_id, book_id
 
 author_id references user, book_id references book
-
-
-### Comments
-Column Name | Data Type | Details
---- | --- | ---
-id | integer | not null, primary key
-body | text | allow_nil
-author_id | integer | not null, indexed, unique, foreign key
-book_id | integer | not null, indexed, unique, foreign key
-created_at | datetime | not null
-updated_at | datetime | not null
-
-index on author_id, book_id
-
-author_id references user, book_id references book
-
-
-### Status
-Column Name | Data Type | Details
---- | --- | ---
-id | integer | not null, primary key
-user_id | integer | not null, indexed, unique, foreign key
-book_id | integer | not null, indexed, unique, foreign key
-current_status | string | not null, default: "Not read"
-created_at | datetime | not null
-updated_at | datetime | not null
-
-index on user_id, book_id
-
-user_id references user, book_id references book
