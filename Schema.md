@@ -14,6 +14,7 @@ updated_at | datetime | not null
 
 index on username
 
+
 ### Books
 Column Name | Data Type | Details
 --- | --- | ---
@@ -31,6 +32,7 @@ index on title, bookshelf_id
 
 bookshelf_id references bookshelf
 
+
 ### Bookshelves
 Column Name | Data Type | Details
 --- | --- | ---
@@ -43,6 +45,7 @@ updated_at | datetime | not null
 index on title, user_id
 
 user_id references user
+
 
 ### Reviews
 Column Name | Data Type | Details
