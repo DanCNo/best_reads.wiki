@@ -40,9 +40,23 @@ user_id | integer | not null, indexed, unique, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
-index on title, user_id
+index on [title, user_id], unique true
 
 user_id references user
+
+
+### Shelvings
+Column Name | Data Type | Details
+--- | --- | ---
+id | integer | not null, primary key
+bookshelf_id | integer | not null, indexed, foreign key
+book_id | integer | not null, indexed, foreign key
+created_at | datetime | not null
+updated_at | datetime | not null
+
+index on [bookshelf_id, book_id], unique true
+
+author_id references user, book_id references book
 
 
 ### Reviews
@@ -57,6 +71,6 @@ book_id | integer | not null, indexed, unique, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
-index on author_id, book_id
+index on [author_id, book_id] unique true
 
 author_id references user, book_id references book
