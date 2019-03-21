@@ -35,7 +35,7 @@ Column Name | Data Type | Details
 --- | --- | ---
 id | integer | not null, primary key
 title | string | not null
-default | string | restricted choice ["read", "currently reading", "have read"]
+default | string | allow_nil
 user_id | integer | not null, indexed, unique, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
