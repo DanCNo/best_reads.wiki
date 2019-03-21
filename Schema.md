@@ -24,13 +24,10 @@ description | string | not null
 author | string | not null
 pages | integer | not null
 published_date | date | not null
-bookshelf_id | integer | allow_nil, indexed, unique, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
-index on title, bookshelf_id
-
-bookshelf_id references bookshelf
+index on title
 
 
 ### Bookshelves
