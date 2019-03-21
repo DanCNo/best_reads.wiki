@@ -11,6 +11,7 @@ password_digest | string | not null
 session_token | string | not null, indexed, unique
 created_at | datetime | not null
 updated_at | datetime | not null
+
 index on username
 
 ### Books
@@ -25,7 +26,9 @@ published_date | date | not null
 bookshelf_id | integer | allow_nil, indexed, unique
 created_at | datetime | not null
 updated_at | datetime | not null
+
 index on title, bookshelf_id
+bookshelf_id references bookshelf
 
 ### Bookshelves
 Column Name | Data Type | Details
@@ -35,7 +38,9 @@ title | string | not null
 user_id | integer | not null, indexed, unique
 created_at | datetime | not null
 updated_at | datetime | not null
+
 index on title, user_id
+user_id references user
 
 ### Reviews
 Column Name | Data Type | Details
@@ -48,4 +53,6 @@ author_id | integer | not null, indexed, unique
 book_id | integer | not null, indexed, unique
 created_at | datetime | not null
 updated_at | datetime | not null
+
 index on author_id, book_id
+author_id references user, book_id references book
