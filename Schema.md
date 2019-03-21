@@ -28,6 +28,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 index on title, bookshelf_id
+
 bookshelf_id references bookshelf
 
 ### Bookshelves
@@ -40,6 +41,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 index on title, user_id
+
 user_id references user
 
 ### Reviews
@@ -55,4 +57,5 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 index on author_id, book_id
+
 author_id references user, book_id references book
