@@ -38,6 +38,7 @@ Column Name | Data Type | Details
 --- | --- | ---
 id | integer | not null, primary key
 title | string | not null
+default | boolean | not null
 user_id | integer | not null, indexed, unique, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
