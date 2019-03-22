@@ -1,8 +1,15 @@
+# Sample State
+js```
+
+
+
+
 {
   entities: {
     users: {
       1: {
         id: 1,
+
         username: "pageturnerismyrealname",
         bookshelf_ids: ["1", "2", "3", "8"]
       },
@@ -54,3 +61,4 @@
   },
   session: { currentUserId: 1 }
 }
+```
