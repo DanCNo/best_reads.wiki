@@ -14,6 +14,7 @@
 * `POST /api/users` For signup
 
 ### Session
+* `GET /api/session`
 * `POST /api/session` For login
 * `DELETE /api/session` For logout
 
@@ -30,5 +31,5 @@
 
 ### Reviews
 * `POST /api/books/:book_id/reviews` For creating a review
-* `DELETE /api/books/:book_id/reviews/:id` For deleting a review
+* `DELETE /api/books/reviews/:id` For deleting a review
 * `PATCH /api/books/:book_id/reviews/:id` For editing a review
