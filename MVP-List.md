@@ -7,13 +7,13 @@
 
 ## 3) Books [03/29/19]
 * Books are seeded
-* Books can be added to bookshelves
 * Books have a show page
 
 ## 4) Bookshelves [03/31/19]
 * Users begin with 3 default bookshelves (read, currently reading, have read)
 * Users can add other custom bookshelves while logged in
 * Users can edit bookshelves while logged in
+* Books can be added to bookshelves
 
 ## 5) Reviews [04/02/19]
 * Users can CRUD reviews while logged in
