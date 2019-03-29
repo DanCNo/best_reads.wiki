@@ -23,7 +23,7 @@ title | string | not null
 description | string | not null
 author | string | not null
 pages | integer | not null
-published_date | date | not null
+year_published | integer | not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
