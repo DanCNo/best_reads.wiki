@@ -21,7 +21,7 @@
         description: "A man is wrongfully imprisoned, escapes from jail, acquires a fortune and takes revenge",
         author: "Alexandre Dumas",
         pages: 1488,
-        published_date: "1844",
+        year_published: "1844",
         review_ids: [1,4,5,8]
       }
     },
