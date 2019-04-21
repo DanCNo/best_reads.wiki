@@ -65,7 +65,6 @@ author_id references user, book_id references book
 Column Name | Data Type | Details
 --- | --- | ---
 id | integer | not null, primary key
-title | string | not null
 body | text | allow_blank
 rating | integer | not null
 author_id | integer | not null, indexed, unique, foreign key
