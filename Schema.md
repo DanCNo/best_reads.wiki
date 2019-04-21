@@ -25,6 +25,7 @@ author | string | not null
 pages | integer | not null
 year_published | integer | not null
 isbn_13 | integer | not null
+cover_url | string |
 created_at | datetime | not null
 updated_at | datetime | not null
 
